@@ -7,7 +7,7 @@
 Coming soon - _Push notifications with message queue and webhook_
 Coming soon later - _Historical Data and analytics with cassandra_
 
-3. **Four horses** -
+3. ### Four horses -
 
 ---
 
@@ -34,12 +34,10 @@ Webpack as bundler.
 d. **Nginx for proxy**
 Nginx would be used for hosting the application at port 80, proxying and routing.
 
-4. **Bolts and Nuts in the Quiver-**
-a. Consul
+4. ### Bolts and Nuts in the Quiver-
+a. **Consul**
 Using consul as secrets store and manager for various secrets and tokens needed in the system.
-b. Github Actions (as Jenkins killer)
+b. **Github Actions (as Jenkins killer)**
 Github actions is for Continuous Integration with help of various workflows those get triggered on push or pull_request
-c. Gitpod.io
+c. **Gitpod.io**
 Gitpod is for infrastructure provisioning.
-Another last word, or last image, for all greedy visitors.
-Hook - comment with github user name for access to git repo
