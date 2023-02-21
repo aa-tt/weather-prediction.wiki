@@ -1,4 +1,4 @@
-# Dockerized Weather App with React for UI, Kotlin - Springboot - Okhttp3 - OpenAPI for API, Redis for Cache, Nginx for proxy, Open Weather API for RealTimeData
+# Dockerized Weather App with Typescript - React - Rxjs for UI, Kotlin - Springboot - Okhttp3 - OpenAPI for API, Redis for Cache, Nginx for proxy, Open Weather API for RealTimeData
 
 1. **Last thing first** - git repo https://github.com/aa-tt/weather-prediction
 2. **First thing first** - architecture diagram and deployment description
