@@ -2,6 +2,7 @@
 
 1. **Last thing first** - git repo https://github.com/aa-tt/weather-prediction
 2. **First thing first** - architecture diagram and deployment description
+![](https://github.com/aa-tt/weather-prediction/blob/master/awsarchitecture.png)
 ![](https://github.com/aa-tt/weather-prediction/blob/master/architecture.png)
 
 Coming soon - _Push notifications with message queue and webhook_
