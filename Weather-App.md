@@ -1,7 +1,9 @@
 # Dockerized Weather App with Typescript - React - Rxjs for UI, Kotlin - Springboot - Okhttp3 - OpenAPI for API, Redis for Cache, Nginx for reverse proxy, Open Weather API for RealTimeData
 
+Hosted here — http://outorin.life/ (hosted at GCP) or https://d4eqhqi6419gn.cloudfront.net/ (hosted in AWS)
+
 1. **Last thing first** - git repo https://github.com/aa-tt/weather-prediction
-2. **First thing first** - architecture diagram and deployment description
+2. **First thing first** - architecture diagram and deployment description - AWS and Agnostic
 ![](https://github.com/aa-tt/weather-prediction/blob/master/awsarchitecture.png)
 ![](https://github.com/aa-tt/weather-prediction/blob/master/architecture.png)
 
